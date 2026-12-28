@@ -1,123 +1,123 @@
-Політика конфіденційності BeeMate
-Дата набрання чинності: 27 грудня 2026 року
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Політика конфіденційності BeeMate / BeeMate Privacy Policy</title>
+<style>
+body{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;color:#242424}
+h1,h2{line-height:1.25} .muted{color:#666} hr{margin:3rem 0}
+</style>
+</head>
+<body>
+<article lang="uk">
+<h1>Політика конфіденційності BeeMate</h1>
+<p><strong>Дата набрання чинності:</strong> 27 грудня 2026 року</p>
+<p><strong>Застосунок:</strong> BeeMate (Android), пакет <code>com.beemate.app</code>.</p>
+<p><strong>Розробник і контакт з питань конфіденційності:</strong> Andrii Strykhaliuk, <a href="mailto:beemate.support@gmail.com">beemate.support@gmail.com</a>.</p>
+<p>Ця політика пояснює, які дані обробляє BeeMate, для чого вони потрібні, кому можуть передаватися та як користувач може керувати ними. BeeMate призначений для ведення обліку пасік, вуликів, оглядів, робіт і завдань.</p>
 
-Застосунок: BeeMate (Android), пакет com.beemate.app.
+<h2>1. Обліковий запис і локальні дані</h2>
+<p>У поточній версії BeeMate не вимагає створення облікового запису та не має власного сервера для синхронізації даних пасіки. Основні записи — пасіки, вулики, огляди, завдання, історія робіт, налаштування та локальні сповіщення — зберігаються в базі даних на пристрої.</p>
+<p>Користувач може самостійно створювати резервну копію ZIP. Така копія може містити базу даних BeeMate та голосові записи оглядів. ZIP-файл не шифрується самим BeeMate і не захищається паролем. Якщо користувач зберігає або надсилає його через сторонній сервіс, до нього застосовуються умови цього сервісу. Не передавайте резервну копію стороннім особам, якщо вона містить приватну інформацію.</p>
+<p>На Android також увімкнено системне резервне копіювання Android для бази даних застосунку. Фактичне виконання та відновлення такого резервного копіювання залежать від налаштувань Android, облікового запису та пристрою. Голосові файли та експортовані ZIP-файли не включені до правил Android Auto Backup.</p>
 
-Розробник і контакт з питань конфіденційності: Andrii Strykhaliuk, beemate.support@gmail.com.
+<h2>2. Дані про місцезнаходження</h2>
+<p>Якщо користувач надає дозвіл на геолокацію та використовує функцію визначення поточного місця, BeeMate отримує координати пристрою. Координати використовуються для визначення зрозумілої назви місця та для отримання прогнозу погоди для вибраного місця.</p>
+<ul>
+<li><strong>Nominatim / OpenStreetMap:</strong> координати широти й довготи передаються до сервісу Nominatim для зворотного геокодування — визначення назви населеного пункту/місця. У застосунку реалізовано локальний кеш успішних результатів і обмеження частоти запитів на одному встановленні.</li>
+<li><strong>Open-Meteo:</strong> координати вибраного місця передаються до Open-Meteo для пошуку місць та отримання погодних даних. Пошук місць може виконуватися за текстом, введеним користувачем, без запиту GPS-дозволу.</li>
+</ul>
+<p>Доступ до геолокації можна відкликати в системних налаштуваннях Android. Якщо дозвіл не надано, користувач може вручну вибрати місце, де це підтримується.</p>
 
-Ця політика пояснює, які дані обробляє BeeMate, для чого вони потрібні, кому можуть передаватися та як користувач може керувати ними. BeeMate призначений для ведення обліку пасік, вуликів, оглядів, робіт і завдань.
+<h2>3. Голосові записи та мікрофон</h2>
+<p>BeeMate використовує дозвіл на запис аудіо для створення голосових нотаток/записів під час роботи з оглядами. Аудіофайли зберігаються локально на пристрої та можуть бути включені до ZIP-резервної копії, яку користувач створює самостійно. Код застосунку формує цю копію локально; BeeMate не завантажує голосові записи на власний сервер.</p>
+<p>Застосунок також використовує системну службу розпізнавання мовлення через платформний механізм. Обробка мовлення може виконуватися операційною системою або її постачальником відповідно до системних налаштувань і політик цього постачальника. Не диктуйте конфіденційні дані, якщо не погоджуєтеся з умовами відповідної системної служби.</p>
 
-1. Обліковий запис і локальні дані
-У поточній версії BeeMate не вимагає створення облікового запису та не має власного сервера для синхронізації даних пасіки. Основні записи — пасіки, вулики, огляди, завдання, історія робіт, налаштування та локальні сповіщення — зберігаються в базі даних на пристрої.
+<h2>4. Аналітика та звіти про помилки</h2>
+<p>BeeMate інтегрує Firebase Analytics і Firebase Crashlytics від Google. У коді застосунку передбачено події створення пасіки, створення вулика та збереження огляду (із параметром способу огляду). Firebase Analytics також може автоматично збирати технічні дані про використання застосунку відповідно до налаштувань SDK.</p>
+<p>Crashlytics передає звіти про збої, стек викликів та пов'язані технічні відомості про стан застосунку й пристрій, щоб розробник міг знаходити та виправляти помилки. Не додавайте до діагностичних повідомлень паролі або інші секрети.</p>
+<p>Детальні відомості про обробку даних Google наведені в <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a> та <a href="https://firebase.google.com/docs/android/play-data-disclosure">Firebase data disclosure for Google Play</a>.</p>
 
-Користувач може самостійно створювати резервну копію ZIP. Така копія може містити базу даних BeeMate та голосові записи оглядів. ZIP-файл не шифрується самим BeeMate і не захищається паролем. Якщо користувач зберігає або надсилає його через сторонній сервіс, до нього застосовуються умови цього сервісу. Не передавайте резервну копію стороннім особам, якщо вона містить приватну інформацію.
+<h2>5. Перевірка оновлень</h2>
+<p>BeeMate періодично звертається до публічного JSON-файлу на GitHub Gist, щоб перевірити наявність нової версії та отримати посилання на оновлення. У перевіреному коді запит не додає до цього звернення координати пасіки чи записи користувача. GitHub може обробляти стандартні технічні дані запиту відповідно до власної політики конфіденційності.</p>
 
-На Android також увімкнено системне резервне копіювання Android для бази даних застосунку. Фактичне виконання та відновлення такого резервного копіювання залежать від налаштувань Android, облікового запису та пристрою. Голосові файли та експортовані ZIP-файли не включені до правил Android Auto Backup.
+<h2>6. Передача даних третім сторонам</h2>
+<p>BeeMate не продає персональні дані та не використовує рекламні SDK. Дані передаються зовнішнім сервісам лише в межах функцій, описаних вище: Google Firebase для аналітики/діагностики, Open-Meteo для геокодування/погоди, Nominatim для зворотного геокодування, GitHub для перевірки оновлень, а також системному постачальнику розпізнавання мовлення, коли користувач запускає відповідну функцію.</p>
+<p>Цей перелік стосується інтеграцій, виявлених у перевіреному вихідному коді. Склад сторонніх SDK може змінитися з оновленнями застосунку.</p>
 
-2. Дані про місцезнаходження
-Якщо користувач надає дозвіл на геолокацію та використовує функцію визначення поточного місця, BeeMate отримує координати пристрою. Координати використовуються для визначення зрозумілої назви місця та для отримання прогнозу погоди для вибраного місця.
+<h2>7. Зберігання, видалення та резервні копії</h2>
+<p>Локальні записи зберігаються на пристрої, доки користувач не видалить їх у застосунку (якщо відповідна функція доступна), не очистить дані BeeMate або не видалить застосунок. Видалення застосунку саме по собі не гарантує видалення копій, які користувач раніше експортував, передав іншим особам або які зберігаються у системному резервному копіюванні.</p>
+<p>Оскільки в поточній версії немає реєстрації облікового запису та власного хмарного сховища даних пасіки, немає окремого серверного профілю BeeMate для видалення. Щодо запитів про приватність, даних Firebase або допомоги з локальними даними звертайтеся на <a href="mailto:beemate.support@gmail.com">beemate.support@gmail.com</a>. Дані, які обробляють Google, Open-Meteo, OpenStreetMap/Nominatim, GitHub або системний постачальник мовлення, також підпадають під політики цих постачальників.</p>
 
-Nominatim / OpenStreetMap: координати широти й довготи передаються до сервісу Nominatim для зворотного геокодування — визначення назви населеного пункту/місця. У застосунку реалізовано локальний кеш успішних результатів і обмеження частоти запитів на одному встановленні.
-Open-Meteo: координати вибраного місця передаються до Open-Meteo для пошуку місць та отримання погодних даних. Пошук місць може виконуватися за текстом, введеним користувачем, без запиту GPS-дозволу.
-Доступ до геолокації можна відкликати в системних налаштуваннях Android. Якщо дозвіл не надано, користувач може вручну вибрати місце, де це підтримується.
+<h2>8. Безпека</h2>
+<p>Застосунок використовує HTTPS для мережевих запитів до перелічених API. Основні дані пасіки зберігаються локально в базі SQLite. ZIP-резервні копії, створені користувачем, не шифруються BeeMate. Жоден спосіб зберігання або передавання даних не може бути гарантовано абсолютно безпечним.</p>
 
-3. Голосові записи та мікрофон
-BeeMate використовує дозвіл на запис аудіо для створення голосових нотаток/записів під час роботи з оглядами. Аудіофайли зберігаються локально на пристрої та можуть бути включені до ZIP-резервної копії, яку користувач створює самостійно. Код застосунку формує цю копію локально; BeeMate не завантажує голосові записи на власний сервер.
+<h2>9. Діти</h2>
+<p>BeeMate є інструментом обліку пасіки й не призначений спеціально для дітей. Якщо ви вважаєте, що дитина надала персональні дані через зовнішню службу, зверніться до відповідного постачальника та до розробника за контактною адресою.</p>
 
-Застосунок також використовує системну службу розпізнавання мовлення через платформний механізм. Обробка мовлення може виконуватися операційною системою або її постачальником відповідно до системних налаштувань і політик цього постачальника. Не диктуйте конфіденційні дані, якщо не погоджуєтеся з умовами відповідної системної служби.
+<h2>10. Зміни політики</h2>
+<p>Політика може оновлюватися разом зі змінами функцій, SDK або законодавчих вимог. Актуальна редакція має бути доступна за тією самою публічною URL-адресою. Дата набрання чинності вказується на початку документа.</p>
 
-4. Аналітика та звіти про помилки
-BeeMate інтегрує Firebase Analytics і Firebase Crashlytics від Google. У коді застосунку передбачено події створення пасіки, створення вулика та збереження огляду (із параметром способу огляду). Firebase Analytics також може автоматично збирати технічні дані про використання застосунку відповідно до налаштувань SDK.
+<h2>11. Контакт</h2>
+<p>З питань конфіденційності та обробки даних: <a href="mailto:beemate.support@gmail.com">beemate.support@gmail.com</a>.</p>
+<p class="muted">Розробник: Andrii Strykhaliuk.</p>
+</article>
 
-Crashlytics передає звіти про збої, стек викликів та пов'язані технічні відомості про стан застосунку й пристрій, щоб розробник міг знаходити та виправляти помилки. Не додавайте до діагностичних повідомлень паролі або інші секрети.
+<hr>
 
-Детальні відомості про обробку даних Google наведені в Firebase Privacy and Security та Firebase data disclosure for Google Play.
+<article lang="en">
+<h1>BeeMate Privacy Policy</h1>
+<p><strong>Effective date:</strong> 27 December 2026</p>
+<p><strong>App:</strong> BeeMate for Android, package <code>com.beemate.app</code>.</p>
+<p><strong>Developer and privacy contact:</strong> Andrii Strykhaliuk, <a href="mailto:beemate.support@gmail.com">beemate.support@gmail.com</a>.</p>
+<p>This policy explains what information BeeMate processes, why it is used, when it is sent to third parties, and how users can manage it. BeeMate helps beekeepers manage apiaries, hives, inspections, work history, and tasks.</p>
 
-5. Перевірка оновлень
-BeeMate періодично звертається до публічного JSON-файлу на GitHub Gist, щоб перевірити наявність нової версії та отримати посилання на оновлення. У перевіреному коді запит не додає до цього звернення координати пасіки чи записи користувача. GitHub може обробляти стандартні технічні дані запиту відповідно до власної політики конфіденційності.
+<h2>1. Account and locally stored data</h2>
+<p>The current version of BeeMate does not require account creation and does not provide its own cloud synchronization server for apiary records. Core records — apiaries, hives, inspections, tasks, work history, settings, and local notifications — are stored in the app's database on the device.</p>
+<p>Users can manually create a ZIP backup. It may contain the BeeMate database and inspection audio recordings. The ZIP file is not encrypted or password-protected by BeeMate. If a user stores or shares it through another service, that service's terms apply. Do not share a backup if it contains information you do not want others to access.</p>
+<p>Android system backup is also enabled for the app database. Whether a backup is actually made or restored depends on Android, device, and account settings. Audio files and exported ZIP files are not included in BeeMate's Android Auto Backup rules.</p>
 
-6. Передача даних третім сторонам
-BeeMate не продає персональні дані та не використовує рекламні SDK. Дані передаються зовнішнім сервісам лише в межах функцій, описаних вище: Google Firebase для аналітики/діагностики, Open-Meteo для геокодування/погоди, Nominatim для зворотного геокодування, GitHub для перевірки оновлень, а також системному постачальнику розпізнавання мовлення, коли користувач запускає відповідну функцію.
+<h2>2. Location data</h2>
+<p>If a user grants location permission and uses the current-location feature, BeeMate obtains the device's coordinates. Coordinates are used to obtain a readable place name and weather information for the selected location.</p>
+<ul>
+<li><strong>Nominatim / OpenStreetMap:</strong> latitude and longitude are sent to Nominatim for reverse geocoding. BeeMate caches successful results locally and rate-limits requests on each app installation.</li>
+<li><strong>Open-Meteo:</strong> coordinates of the selected place are sent to Open-Meteo for place search and weather forecasts. Text-based place search can be used without requesting GPS permission.</li>
+</ul>
+<p>Users can revoke location permission in Android settings. Where supported, a place can be selected manually instead.</p>
 
-Цей перелік стосується інтеграцій, виявлених у перевіреному вихідному коді. Склад сторонніх SDK може змінитися з оновленнями застосунку.
+<h2>3. Voice recordings and microphone</h2>
+<p>BeeMate requests microphone access to create voice notes/recordings associated with inspections. Audio files are stored locally on the device and may be included in a ZIP backup created by the user. The app creates this archive locally and does not upload voice recordings to a BeeMate-operated server.</p>
+<p>The app also uses the platform speech-recognition service. Speech processing may be performed by the operating system or its provider, depending on system settings and that provider's policies. Do not dictate confidential information if you do not agree with the relevant system service's terms.</p>
 
-7. Зберігання, видалення та резервні копії
-Локальні записи зберігаються на пристрої, доки користувач не видалить їх у застосунку (якщо відповідна функція доступна), не очистить дані BeeMate або не видалить застосунок. Видалення застосунку саме по собі не гарантує видалення копій, які користувач раніше експортував, передав іншим особам або які зберігаються у системному резервному копіюванні.
+<h2>4. Analytics and crash reports</h2>
+<p>BeeMate integrates Google Firebase Analytics and Firebase Crashlytics. The app code defines events for apiary creation, hive creation, and inspection saving (including the inspection method parameter). Firebase Analytics may also automatically collect technical app-usage information according to SDK configuration.</p>
+<p>Crashlytics sends crash reports, stack traces, and related technical information about app state and device context so the developer can diagnose and fix issues. Do not include passwords or other secrets in diagnostic messages.</p>
+<p>See <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a> and <a href="https://firebase.google.com/docs/android/play-data-disclosure">Firebase data disclosure for Google Play</a> for Google's information.</p>
 
-Оскільки в поточній версії немає реєстрації облікового запису та власного хмарного сховища даних пасіки, немає окремого серверного профілю BeeMate для видалення. Щодо запитів про приватність, даних Firebase або допомоги з локальними даними звертайтеся на beemate.support@gmail.com. Дані, які обробляють Google, Open-Meteo, OpenStreetMap/Nominatim, GitHub або системний постачальник мовлення, також підпадають під політики цих постачальників.
+<h2>5. Update checks</h2>
+<p>BeeMate periodically requests a public JSON file hosted on GitHub Gist to check the latest app version and obtain an update link. The inspected app code does not attach apiary coordinates or user records to this request. GitHub may process standard technical request information under its own privacy policy.</p>
 
-8. Безпека
-Застосунок використовує HTTPS для мережевих запитів до перелічених API. Основні дані пасіки зберігаються локально в базі SQLite. ZIP-резервні копії, створені користувачем, не шифруються BeeMate. Жоден спосіб зберігання або передавання даних не може бути гарантовано абсолютно безпечним.
+<h2>6. Third-party services</h2>
+<p>BeeMate does not sell personal data and does not use advertising SDKs. Data is sent to external services only as part of the features described above: Google Firebase for analytics and diagnostics, Open-Meteo for geocoding and weather, Nominatim for reverse geocoding, GitHub for update checks, and the platform speech-recognition provider when the user invokes speech recognition.</p>
+<p>This list reflects integrations identified in the reviewed source code. Third-party SDKs may change in future app versions.</p>
 
-9. Діти
-BeeMate є інструментом обліку пасіки й не призначений спеціально для дітей. Якщо ви вважаєте, що дитина надала персональні дані через зовнішню службу, зверніться до відповідного постачальника та до розробника за контактною адресою.
+<h2>7. Retention, deletion, and backups</h2>
+<p>Local records remain on the device until the user deletes them in the app (where a delete function is available), clears BeeMate's app data, or uninstalls the app. Uninstalling the app does not necessarily delete copies previously exported or shared by the user, or copies retained by system backup.</p>
+<p>Because the current version has no account registration and no BeeMate-operated cloud storage for apiary records, there is no BeeMate server account profile to delete. For privacy requests, Firebase-related questions, or help with local data, contact <a href="mailto:beemate.support@gmail.com">beemate.support@gmail.com</a>. Data processed by Google, Open-Meteo, OpenStreetMap/Nominatim, GitHub, or the platform speech provider is also subject to those providers' policies.</p>
 
-10. Зміни політики
-Політика може оновлюватися разом зі змінами функцій, SDK або законодавчих вимог. Актуальна редакція має бути доступна за тією самою публічною URL-адресою. Дата набрання чинності вказується на початку документа.
+<h2>8. Security</h2>
+<p>The app uses HTTPS for network requests to the listed APIs. Core apiary data is stored locally in an SQLite database. ZIP backups created by the user are not encrypted by BeeMate. No method of storage or transmission can be guaranteed to be completely secure.</p>
 
-11. Контакт
-З питань конфіденційності та обробки даних: beemate.support@gmail.com.
+<h2>9. Children</h2>
+<p>BeeMate is a beekeeping management tool and is not specifically designed for children. If you believe a child has provided personal data through an external service, contact that provider and the developer using the contact address below.</p>
 
-Розробник: Andrii Strykhaliuk.
+<h2>10. Policy changes</h2>
+<p>This policy may be updated when app features, SDKs, or legal requirements change. The current version should remain available at the same public URL. The effective date is shown at the top of this document.</p>
 
-BeeMate Privacy Policy
-Effective date: 27 December 2026
-
-App: BeeMate for Android, package com.beemate.app.
-
-Developer and privacy contact: Andrii Strykhaliuk, beemate.support@gmail.com.
-
-This policy explains what information BeeMate processes, why it is used, when it is sent to third parties, and how users can manage it. BeeMate helps beekeepers manage apiaries, hives, inspections, work history, and tasks.
-
-1. Account and locally stored data
-The current version of BeeMate does not require account creation and does not provide its own cloud synchronization server for apiary records. Core records — apiaries, hives, inspections, tasks, work history, settings, and local notifications — are stored in the app's database on the device.
-
-Users can manually create a ZIP backup. It may contain the BeeMate database and inspection audio recordings. The ZIP file is not encrypted or password-protected by BeeMate. If a user stores or shares it through another service, that service's terms apply. Do not share a backup if it contains information you do not want others to access.
-
-Android system backup is also enabled for the app database. Whether a backup is actually made or restored depends on Android, device, and account settings. Audio files and exported ZIP files are not included in BeeMate's Android Auto Backup rules.
-
-2. Location data
-If a user grants location permission and uses the current-location feature, BeeMate obtains the device's coordinates. Coordinates are used to obtain a readable place name and weather information for the selected location.
-
-Nominatim / OpenStreetMap: latitude and longitude are sent to Nominatim for reverse geocoding. BeeMate caches successful results locally and rate-limits requests on each app installation.
-Open-Meteo: coordinates of the selected place are sent to Open-Meteo for place search and weather forecasts. Text-based place search can be used without requesting GPS permission.
-Users can revoke location permission in Android settings. Where supported, a place can be selected manually instead.
-
-3. Voice recordings and microphone
-BeeMate requests microphone access to create voice notes/recordings associated with inspections. Audio files are stored locally on the device and may be included in a ZIP backup created by the user. The app creates this archive locally and does not upload voice recordings to a BeeMate-operated server.
-
-The app also uses the platform speech-recognition service. Speech processing may be performed by the operating system or its provider, depending on system settings and that provider's policies. Do not dictate confidential information if you do not agree with the relevant system service's terms.
-
-4. Analytics and crash reports
-BeeMate integrates Google Firebase Analytics and Firebase Crashlytics. The app code defines events for apiary creation, hive creation, and inspection saving (including the inspection method parameter). Firebase Analytics may also automatically collect technical app-usage information according to SDK configuration.
-
-Crashlytics sends crash reports, stack traces, and related technical information about app state and device context so the developer can diagnose and fix issues. Do not include passwords or other secrets in diagnostic messages.
-
-See Firebase Privacy and Security and Firebase data disclosure for Google Play for Google's information.
-
-5. Update checks
-BeeMate periodically requests a public JSON file hosted on GitHub Gist to check the latest app version and obtain an update link. The inspected app code does not attach apiary coordinates or user records to this request. GitHub may process standard technical request information under its own privacy policy.
-
-6. Third-party services
-BeeMate does not sell personal data and does not use advertising SDKs. Data is sent to external services only as part of the features described above: Google Firebase for analytics and diagnostics, Open-Meteo for geocoding and weather, Nominatim for reverse geocoding, GitHub for update checks, and the platform speech-recognition provider when the user invokes speech recognition.
-
-This list reflects integrations identified in the reviewed source code. Third-party SDKs may change in future app versions.
-
-7. Retention, deletion, and backups
-Local records remain on the device until the user deletes them in the app (where a delete function is available), clears BeeMate's app data, or uninstalls the app. Uninstalling the app does not necessarily delete copies previously exported or shared by the user, or copies retained by system backup.
-
-Because the current version has no account registration and no BeeMate-operated cloud storage for apiary records, there is no BeeMate server account profile to delete. For privacy requests, Firebase-related questions, or help with local data, contact beemate.support@gmail.com. Data processed by Google, Open-Meteo, OpenStreetMap/Nominatim, GitHub, or the platform speech provider is also subject to those providers' policies.
-
-8. Security
-The app uses HTTPS for network requests to the listed APIs. Core apiary data is stored locally in an SQLite database. ZIP backups created by the user are not encrypted by BeeMate. No method of storage or transmission can be guaranteed to be completely secure.
-
-9. Children
-BeeMate is a beekeeping management tool and is not specifically designed for children. If you believe a child has provided personal data through an external service, contact that provider and the developer using the contact address below.
-
-10. Policy changes
-This policy may be updated when app features, SDKs, or legal requirements change. The current version should remain available at the same public URL. The effective date is shown at the top of this document.
-
-11. Contact
-Privacy and data handling questions: beemate.support@gmail.com.
-
-Developer: Andrii Strykhaliuk.
+<h2>11. Contact</h2>
+<p>Privacy and data handling questions: <a href="mailto:beemate.support@gmail.com">beemate.support@gmail.com</a>.</p>
+<p class="muted">Developer: Andrii Strykhaliuk.</p>
+</article>
+</body>
+</html>
